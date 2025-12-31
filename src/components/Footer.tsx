@@ -15,6 +15,7 @@ const Footer = () => {
                         © {year}{' '}
                         <span className="font-semibold bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">
                             {getTranslation('news', language)}
+                            <h1>there are more things</h1>
                         </span>
                         . {getTranslation('allRightsReserved', language)}
                     </p>
