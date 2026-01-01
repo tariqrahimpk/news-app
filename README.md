@@ -2,6 +2,30 @@
 
 A modern, fully functional news application built with React 18+, TypeScript, Redux Toolkit, RTK Query, and TailwindCSS.
 
+# Design & UI Note
+
+This project was developed with a primary focus on technical requirements and core functionality rather than advanced UI/UX design.
+
+The UI and layout are intentionally kept simple and minimal
+
+No additional UI elements or enhancements were added beyond the task requirements
+
+The goal was to demonstrate:
+
+React 18 with TypeScript
+
+Redux Toolkit & RTK Query
+
+Light/Dark theme management
+
+Language toggle (English / Arabic)
+
+Data fetching, routing, and state persistence using localStorage
+
+While the visual design may not be highly polished, all requested features are fully implemented and functional according to the task description.
+
+If needed, the design and user experience can be further improved with additional time or design guidelines.
+
 ## Features
 
 - 📰 **News Fetching**: Fetches news posts from JSONPlaceholder API with author information
